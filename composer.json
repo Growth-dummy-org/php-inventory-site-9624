@@ -1,0 +1,13 @@
+{
+  "name": "growth-dummy/php-inventory-site-9624",
+  "description": "PHP inventory web app",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
